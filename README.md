@@ -22,7 +22,7 @@ A simple and efficient web-based application to track and manage personal expens
 sh
 Copy
 Edit
-git clone https://github.com/devkalaria/Expense-Tracker.git
+git clone https://github.com/B-Sandhya-Prabhu/My-Expense-Tracker.git
 cd Expense-Tracker
 2️⃣ Set Up the Database
 Import expense_tracker.sql into MySQL
