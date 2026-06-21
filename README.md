@@ -47,12 +47,5 @@ Create a new branch: git checkout -b feature-name
 Commit changes: git commit -m "Added feature"
 Push to GitHub: git push origin feature-name
 Create a Pull Request
-📄 License
-This project is open-source under the MIT License.
 
-📞 Contact
-For any queries or suggestions, reach out at:
-📧 Email: devkalaria@example.com
-🔗 GitHub Profile
 
-🌟 If you like this project, give it a ⭐ on GitHub!
